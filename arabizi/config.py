@@ -13,7 +13,7 @@ import torch.optim as optim
 
 @dataclass
 class DataConfig:
-    data_path: str = "/content/arabizi.csv"
+    data_path: str = "arabizi.csv"
     val_size: float = 0.1
     test_size: float = 0.1
     max_len: int = 128
