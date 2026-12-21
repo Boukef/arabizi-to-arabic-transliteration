@@ -22,7 +22,8 @@ The project trains and compares **13 architectures** under identical conditions:
 | Test | 1,500 |
 
 Vocabulary: 41 source characters, 57 target characters.
-*The dataset is not available yet.*
+
+*The dataset is not publicly available yet.*
 
 ## Results (test set, 1,500 samples)
 Sorted by Character Error Rate (lower is better). All models trained 15 epochs on CPU with the same default hyperparameters.
