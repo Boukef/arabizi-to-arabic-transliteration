@@ -43,5 +43,5 @@ pip install -r requirements.txt
 python main.py
 ```
 
-In Colab, upload the dataset to `/content/arabizi.csv` (see `DataConfig.data_path`)
+In Colab, upload the dataset (see `DataConfig.data_path`)
 and run `!python main.py`.
